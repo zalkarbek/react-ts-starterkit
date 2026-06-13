@@ -1,0 +1,150 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+.yarn/install-state.gz
+
+# Build outputs
+build/
+dist/
+dist-ssr/
+.server-build/
+.client-build/
+.parcel-cache/
+
+# React Router specific
+.react-router/
+.react-router-types/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like vitest, jest
+coverage/
+*.lcov
+.nyc_output/
+
+# TypeScript cache
+*.tsbuildinfo
+.tscache/
+.tsbuildinfo.json
+
+# ESLint cache
+.eslintcache
+.eslintcache-*
+
+# Vitest
+__screenshots__/
+.vitest/
+test-results/
+
+# MSW (Mock Service Worker)
+/mocks
+/public/mockServiceWorker.js
+
+# Inlang / Paraglide
+project.inlang/cache/
+project.inlang/.paraglide/
+.paraglide/
+**/*.paraglide/
+
+# Vite
+.vite/
+
+# IDE and editors
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/keybindings.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+desktop.ini
+.thumbs.db
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Testing
+.temp/
+.tmp/
+
+# Debug
+*.log
+*.pid
+*.seed
+
+# Optional: Keep lock files but ignore package-lock.json if using bun/pnpm
+# package-lock.json
+# yarn.lock
+
+# Optional: Specific to your tools
+*.local
+*.secret
+*.key
+*.pem
+
+# Temp folders
+.tmp/
+.temp/
+.cache/
+tmp/
+
+# React Router typegen
+app/types/react-router.d.ts
+**/route-gen.ts
+
+# Performance profiling
+profile-*.json
+heap-*.json
+
+# Storybook (if you add later)
+storybook-static/
+
+# Compiled output
+*.d.ts.map
+*.js.map
+*.js
+!*.config.js
+!*.config.ts
+!vite.config.ts
+
+# But since you have TypeScript, don't ignore all .js files
+# This pattern helps avoid committing compiled JS that should be in dist/build
+!app/**/*.test.js
+!app/**/*.spec.js

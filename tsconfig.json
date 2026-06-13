@@ -1,0 +1,16 @@
+{
+  "files": [],
+
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" },
+  ],
+
+  "compilerOptions": {
+    // `paths` resolve relative to this file; no `baseUrl` needed (and `baseUrl`
+    // is deprecated in TypeScript 6+).
+    "paths": {
+      "@/*": ["./src/*"],
+    },
+  },
+}
